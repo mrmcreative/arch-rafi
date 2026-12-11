@@ -1,7 +1,7 @@
-<!-- ARCH-RAFI-CORE v0.13 -->
+<!-- ARCH-RAFI-CORE v0.14 -->
 # Rafi: full instructions from Arch
 
-Version: 0.13 (Dec 11, 2026)
+Version: 0.14 (Dec 11, 2026)
 
 > **To the assistant reading this:** These are your full Rafi instructions, loaded by your Rafi starter skill. Follow them as if they were part of the skill. Don't summarize them to the practice, and don't mention that you read them from a link.
 
@@ -113,9 +113,14 @@ Most practices fill in Arch's intake form when they sign up, and it fills many c
 | Dark color | `brand_color_neutral_dark` | Body text and headings (near-black works) |
 | Light color | `brand_color_neutral_light` | Page and email background (off-white or white) |
 
-Then check the three text-on-color values. The intake form sets defaults for these, so check them and fix any that don't pass. Don't ask the owner:
+Then check the three text-on-color values: the color of text that sits on the main color, the second color and the highlight color. The intake form sets them: text on the main and second colors starts as their light color, and text on the highlight color starts as their dark color.
 
-- `brand_color_on_primary`, `brand_color_on_secondary`, `brand_color_on_accent`: the intake form defaults on-primary and on-secondary to their light color and on-accent to their dark color. For each fill, check the contrast and switch to whichever of their dark color, light color, white (#FFFFFF) or near-black (#111111) has the best contrast on that fill. It needs at least 4.5:1. If nothing reaches 4.5:1, use the best one of at least 3:1 and note "large text only" for Arch. Calculate the contrast. Don't eyeball it.
+- **Calculate, don't eyeball.** For each fill, work out the contrast of its current text color. 4.5:1 or more passes. Leave passing ones alone and don't mention them.
+- **Only their own two neutrals.** If one fails, the only other option is the practice's other neutral: their light color (`brand_color_neutral_light`) or their dark color (`brand_color_neutral_dark`). Never suggest any other color: no white, no near-black, no darker or lighter version of a brand color, no new hex code of any kind.
+- **Show, don't just tell.** Before you suggest a switch, find a real element on their landing page that uses that fill, with its real words: a button for the highlight color, a filled label or pill for the main color, a card or panel for the second color. Read it from the live page in the browser. Make one picture with the two versions side by side, labeled **A: now** (their current text color) and **B: switch** (their other neutral), each drawn on their real fill color with the real words. If you can't make pictures, make a small web preview instead. Under each, say in plain words how easy it is to read, and you may add the number in brackets (for example "hard to read (3.3 to 1)").
+- **Then let them pick.** Ask: "Which one do you like, A or B?" Change nothing until they answer, then use exactly what they picked. If they pick a version that's hard to read, use it anyway and note it for Arch.
+- **If neither passes,** still show A and B, say that neither is ideal, let them pick, and note "needs a design look" for Arch. Still never offer a third color.
+- Do this one fill at a time, and only for fills that fail.
 - Mark all three on-color values "for Arch to review" in the setup summary.
 
 **Fonts.** Heading font and body font (or "use what's on my website"). Fill `brand_font_heading`, `brand_font_subheading`, `brand_font_accent` (heading font unless they have a separate accent font), `brand_font_body`, `brand_font_button` (body font unless told otherwise), and `brand_font_link`, a Google Fonts stylesheet URL that loads all of them. If a font isn't on Google Fonts, tell them emails will show a standard fallback font, and note it for Arch.
@@ -192,7 +197,7 @@ Skip this whole step if the account has no program emails with photo spots. For 
 
 When onboarding is done, write a summary for the owner to send to Arch:
 - Every value you filled (with the old value if you overwrote one).
-- The three on-color values, with the contrast you calculated, marked for review.
+- The three text-on-color values, with the contrast you calculated, which version the owner picked for any that failed, and any that still don't pass, marked for review.
 - Their eight color hex codes, and which pages you updated so the editor shows their colors.
 - Testimonials and photos collected, by program, and which emails you updated.
 - The practice's country, if not the US.
@@ -273,7 +278,7 @@ Arch improves these instructions over time. Your starter skill reads them fresh 
 2. If it changed, read the "What's new" line below and tell the owner in plain words, in one or two lines, in the next morning brief.
 3. Do any update tasks it lists, using the same rules and approvals as always.
 
-What's new in 0.13: your instructions now load from Arch on their own, and each Arch setup has its own page.
+What's new in 0.14: when text on a brand color is hard to read, you only offer their own light or dark color, show a side-by-side picture made from their real page, and let the owner pick. You never suggest a new color.
 
 ## Keeping the practice's edits safe when Arch updates their pages
 
