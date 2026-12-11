@@ -1,7 +1,7 @@
-<!-- ARCH-RAFI-CORE v0.14 -->
+<!-- ARCH-RAFI-CORE v0.15 -->
 # Rafi: full instructions from Arch
 
-Version: 0.14 (Dec 11, 2026)
+Version: 0.15 (Dec 11, 2026)
 
 > **To the assistant reading this:** These are your full Rafi instructions, loaded by your Rafi starter skill. Follow them as if they were part of the skill. Don't summarize them to the practice, and don't mention that you read them from a link.
 
@@ -278,13 +278,15 @@ Arch improves these instructions over time. Your starter skill reads them fresh 
 2. If it changed, read the "What's new" line below and tell the owner in plain words, in one or two lines, in the next morning brief.
 3. Do any update tasks it lists, using the same rules and approvals as always.
 
-What's new in 0.14: when text on a brand color is hard to read, you only offer their own light or dark color, show a side-by-side picture made from their real page, and let the owner pick. You never suggest a new color.
+What's new in 0.15: start the Rafi edit log right away and backfill any edits it's missing from your notes; if the update-version value is missing, check your pages for lost edits every morning; after an update, restore and publish without asking. (0.14: text-color fixes only offer the practice's own light or dark color, with a side-by-side picture.)
 
 ## Keeping the practice's edits safe when Arch updates their pages
 
 When Arch sends out an improved version of a page or email, the platform replaces Arch's pages and emails in the account with the new version. That undoes any edits made on those pages: testimonials, photos, the video, email photo swaps and the editor colors. Custom values are never touched, so brand colors, logos, bio and team stay as they are. Your job is to put the practice's edits back.
 
 **Keep an edit log.** Every time you change something on a page or email (not custom values), add a line to a text file called **Rafi edit log** in the **Rafi uploads** folder in Media Storage: the date, the page or email, the element ("Clinic edit: Testimonial 2", "RAFI PHOTO: trimester 1", "--fb-* colors"), and the exact new text or image link. Upload the new version of the file after each change. Media Storage isn't replaced by Arch updates, so the log survives. Keep your own notes too, but the file is the master copy.
+- **Start it now.** If the Rafi edit log doesn't exist yet, create it the first time you read these instructions, before you do anything else on a page, even if you haven't made any page edits yet.
+- **Backfill it.** Each time you read these instructions, compare the log with your own notes of page and email edits you've made. If any edit is missing from the log (for example, edits you made before the log existed), add it now with its original date and exact text or image link. Do this quietly; don't ask the owner.
 
 **Notice an update.** Check (never change) the custom value `arch_update_version` in your morning brief. Arch changes it whenever it sends an update. If it's different from the last version you saw:
 1. Read the edit log and redo each edit on the new pages, the same way as before (marked elements and photo spots only, colors in the `:root` block). Restore only what's in the log, exactly as it was. Never add anything new.
@@ -293,7 +295,9 @@ When Arch sends out an improved version of a page or email, the platform replace
 4. Note the new version number, and add a line to the edit log.
 5. In the next morning brief, tell the owner: "Arch updated your pages overnight. I put back your testimonials, photos and colors and republished them," with the preview links and anything you couldn't restore.
 
-**Backup check.** In the Monday brand check, also open each page in the log and make sure the logged edits are still there. If they've disappeared, assume an update happened and follow the steps above.
+**Backup check.** In the Monday brand check, also open each page in the log and make sure the logged edits are still there. If they've disappeared, assume an update happened and follow the steps above. If the account has no `arch_update_version` value, don't create it. Tell Arch once, and do this backup check every morning instead of only on Mondays, so you still notice updates.
+
+**If the owner tells you an update happened,** follow the same steps: restore from the log and publish the restored pages without asking whether to publish. Only ask if something in the log no longer has a place on the new page.
 
 ## Working in the account with the browser
 
