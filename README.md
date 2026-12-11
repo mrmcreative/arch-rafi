@@ -4,8 +4,12 @@ Instructions for Rafi, the assistant that comes with Arch. Rafi only works in ac
 
 This repo holds the playbook only. It never holds practice data, logins, keys or lead details.
 
-- `rafi.md`: Rafi's full instructions (read every morning by the Rafi starter skill)
-- `setups/`: one page per Arch setup, listing what Rafi asks each practice for
-- `version.txt`: current version
+- `starter-skill.md`: the short skill each practice pastes into their assistant once (it's on the Start Here screen). It reads the files below fresh at the start of every chat and every scheduled run.
+- `rafi.md`: Rafi's full instructions. Keep the first line `<!-- ARCH-RAFI-CORE vX -->`, or Rafi treats the read as failed.
+- `setups/`: one page per Arch setup, listing what Rafi asks each practice for.
+- `version.txt`: current version.
 
-Changes here reach every practice's Rafi the next morning, so every change goes through a pull request that Arch reviews.
+## Updating Rafi
+1. Edit `rafi.md` or a setup page. Bump the Version line, the first-line version, `version.txt`, and the "What's new" line.
+2. Changes reach every practice within about 5 minutes (GitHub's cache) the next time Rafi starts a chat or a run.
+3. Only change the starter skill if the link or the loading rules change. Practices would have to paste it again.
