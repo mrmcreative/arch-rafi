@@ -13,3 +13,6 @@ This repo holds the playbook only. It never holds practice data, logins, keys or
 1. Edit `rafi.md` or a setup page. Bump the Version line, the first-line version, `version.txt`, and the "What's new" line.
 2. Changes reach every practice within about 5 minutes (GitHub's cache) the next time Rafi starts a chat or a run.
 3. Only change the starter skill if the link or the loading rules change. Practices would have to paste it again.
+
+## Sync to the Gist
+Clinic bots load Rafi from the secret Gist, not from this repo. The **Sync to Gist** action (`.github/workflows/sync-gist.yml`) copies `rafi.md` and `setups/*.md` to the Gist after every push to main that changes them (setup pages become `setup-<name>.md` there). It needs the repository secret `GIST_TOKEN`, a GitHub token that can edit Gists. Edit here, not in the Gist: the next sync overwrites Gist edits.

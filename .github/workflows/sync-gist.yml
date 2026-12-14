@@ -1,0 +1,66 @@
+# Copies Rafi's instructions from this repo to the secret Gist that clinic bots load.
+# Runs on every push to main that changes rafi.md or a setup page, or by hand (Actions > Sync to Gist > Run workflow).
+# Needs a repository secret GIST_TOKEN: a GitHub token that can edit Gists.
+name: Sync to Gist
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "rafi.md"
+      - "setups/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-gist
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GIST_ID: 20419222ecb8fb3e2170b5875afc97d2
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the first line
+        run: |
+          head -1 rafi.md | grep -q '^<!-- ARCH-RAFI-CORE v' || { echo "rafi.md must start with <!-- ARCH-RAFI-CORE vX -->"; exit 1; }
+
+      - name: Build the Gist files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          files = {}
+          # The Gist has no folders: setups/x.md becomes setup-x.md, and rafi.md points to the flat names.
+          core = pathlib.Path("rafi.md").read_text()
+          for p in sorted(pathlib.Path("setups").glob("*.md")):
+              core = core.replace(f"`setups/{p.name}`", f"`setup-{p.name}`")
+              files[f"setup-{p.name}"] = {"content": p.read_text()}
+          files["rafi.md"] = {"content": core}
+          pathlib.Path("payload.json").write_text(json.dumps({"files": files}))
+          print("Files:", ", ".join(files))
+          PY
+
+      - name: Update the Gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+        run: |
+          if [ -z "$GIST_TOKEN" ]; then echo "Add the GIST_TOKEN secret first (Settings > Secrets and variables > Actions)."; exit 1; fi
+          code=$(curl -sS -o response.json -w '%{http_code}' -X PATCH \
+            -H "Authorization: Bearer $GIST_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/gists/$GIST_ID" --data @payload.json)
+          echo "GitHub answered $code"
+          [ "$code" = "200" ] || { cat response.json; exit 1; }
+
+      - name: Check the Gist now serves this version
+        run: |
+          want=$(head -1 rafi.md)
+          got=$(python3 -c "import json;print(json.load(open('response.json'))['files']['rafi.md']['content'].splitlines()[0])")
+          echo "Repo: $want"; echo "Gist: $got"
+          [ "$want" = "$got" ]
