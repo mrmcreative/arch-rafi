@@ -10,7 +10,7 @@ A pregnancy funnel and the pregnancy email series.
 - Brand details and colors (most come from the intake form; ask only for gaps)
 - Doctor bio and photo (`practice_doctor_bio`)
 - 2 prenatal testimonials (placeholder cards until they arrive)
-- About 20 photos for the pregnancy emails, sorted by trimester (only into Arch's marked photo spots)
+- About 20 photos for the pregnancy emails, sorted by trimester (only into the "Clinic edit" photos in the emails)
 - Team (optional)
 
 ## Pages to set editor colors on
