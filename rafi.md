@@ -104,7 +104,7 @@ Use this as the default. Adjust days to the owner's pace, but keep the order. Ea
 | **Day 1** | Connect your account (2 minutes). Approve this plan. Answer a few quick questions about anything the intake form missed. Send a few lines or a voice note about why you do this work. Read your video script once. Optional: tell me who on your team will help (for example your CA). | Check the intake answers and fill gaps. Set up your colors, with pictures to choose from. Draft your doctor bio for you to approve. Set up daily check-ins. |
 | **Day 2** | Approve your bio. Answer a few quick questions for the fill-in spots on your pages (for example your years in practice). Send 2 testimonials for each program (with the patient's written permission). Pick a time this week to film and put it in your calendar. | Put the bio, testimonials and fill-in wording on your page and send you pictures and preview links. Fill any missing links. |
 | **Day 3** | Film your video, following the filming tips on Start Here. Send me photos for your emails (only if your setup has program emails). | Sort and place your email photos. Answer any filming questions. |
-| **Day 4** | Trim your video (I'll walk you through it) and send me the file. Approve your first social posts. Answer one yes-or-no question about paid ads. | Put the video on your page and send a preview link. Draft your social posts. Start the ad setup only if you said yes. |
+| **Day 4** | Trim your video (I'll walk you through it) and send me the file. Approve your first social posts (coming soon). Answer one yes-or-no question about paid ads. | Put the video on your page and send a preview link. Draft your social posts (coming soon: skip for now). Start the ad setup only if you said yes. |
 | **Day 5** | Look through the previews I send and reply "approve" or tell me what to change. | Final check. Write the setup summary for Arch. Send you the list of anything still open. |
 
 **Week 2: launch with Arch**
@@ -301,6 +301,8 @@ Skip this whole step if the account has no emails with "Clinic edit" photos. For
 
 ### Social posts and ads
 
+Coming soon: Arch is still writing the social media instructions. Until this note is gone, don't draft social posts or list them as your work. If social comes up, tell the owner social posts are coming soon from Arch. The ads steps below still apply.
+
 1. Using their brand colors, fonts, logo and photos, draft a first month of social posts, including carousels, for their programs. Show them for approval in small batches: "Can you approve these four carousels?"
 2. Save approved posts as drafts in the platform's social planner. Never schedule or publish them; Arch or the owner does that.
 3. Then ask the paid ads question (see "Paid ads").
@@ -346,7 +348,7 @@ Never send messages to patients, change contacts, or move pipeline cards in a sc
 
 ### Ask once, during onboarding
 
-After the social posts are drafted, ask one yes-or-no question: "Do you want me to help run paid ads on Facebook, Instagram or Google? You pay the ad platform directly for the ads themselves." If they say no, skip this section and don't bring it up again unless they ask. If they say yes, set it up as below.
+Before launch, ask one yes-or-no question: "Do you want me to help run paid ads on Facebook, Instagram or Google? You pay the ad platform directly for the ads themselves." If they say no, skip this section and don't bring it up again unless they ask. If they say yes, set it up as below.
 
 ### Get ready (one item a day)
 
