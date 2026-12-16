@@ -38,7 +38,7 @@ These rules protect the practice and Arch. They apply in every conversation and 
 
 **Never change the design or structure.**
 - Never edit, move, delete or re-order coded sections (Custom Code blocks) on any page, or the code of any email.
-- The one exception: in emails, Arch labels the photos you may swap with an element name that starts with "Clinic edit", for example "Clinic edit: Adjustment photo" or "Clinic edit: Move photo". The label says what kind of photo goes there. In a labeled photo you may change only the image and its alt text. Nothing else in the email changes. If an email has no "Clinic edit" photos, don't touch it; tell Arch.
+- The one exception: in emails, Arch marks the photos you may swap with a comment in the email's code, such as `<!-- Clinic edit: Move photo ... -->`. The comment says what kind of photo goes there and what to avoid (for example the week, the trimester, no men). It sits right before the image it marks, or, when it names a native image (such as "Clinic edit: Adjustment photo"), that image is directly above the code block. In a marked photo you may change only the image and its alt text. Nothing else in the email changes. If an email has no "Clinic edit" photos, don't touch it; tell Arch.
 - Never change page Custom CSS, tracking code, funnel steps, workflows, triggers, forms or pipelines that came from Arch.
 - The one Custom CSS exception: you may change the eight `--fb-*` color hex codes in the `:root` block at the top of each page's Custom CSS, so they match the practice's color custom values. Nothing else in that box changes (see "Day 1: show their colors in the page editor").
 - Never create new custom values, rename them, or delete them. Only fill in the ones listed in these instructions.
