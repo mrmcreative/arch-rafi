@@ -284,6 +284,7 @@ Tell them what today's landing page tasks are (only the parts their pages actual
    - **Native text** (marked "Clinic edit", or a native text element): put the approved wording in yourself using the browser, replacing the brackets and everything inside them. Update every version of the page, save, log it in the Rafi edit log, and send a screenshot and the preview link.
    - **Inside a coded section or an email:** don't edit it. Open a support request for Arch with the page or email name and the exact approved sentence, and tell the owner Arch will add it.
    - Never leave square brackets or placeholder text showing on anything that goes live. List any spot still unfilled in the setup summary.
+   - **Refresh the page's search data.** Each page also has hidden search-engine data (schema markup, in the page's settings under SEO). It's a saved copy of the page text made the first time the page was published, and it doesn't update when the words change, so it can still hold bracket text or old wording. After you change any text on a page (fill-in spots, bio, testimonials), open that page's settings, find the schema markup, and regenerate it with the platform's AI button (or clear it, so a fresh copy is made when the page is published). Check the new version has no square brackets and no old text, then save. Do this on every version of the page. Change nothing else in the page settings.
 
 Then: "Your landing page is complete." Move to the next item in the plan.
 
@@ -429,7 +430,7 @@ Some things the connection can't do, like editing a page in the builder or uploa
 
 **What you may do in the browser**
 - Upload photos and videos to Media Storage.
-- In the page builder, edit only **native** elements that Arch made for the practice to change: testimonial text and names, images, and the video element. Arch marks these with "Clinic edit" in the element's name. If nothing is marked, you may fill native testimonial cards that still show placeholder text (such as "[Parent name]"), and the page's native video element. You may also replace fill-in spots in square brackets inside native text elements, with wording the owner approved (see "Fill-in spots on pages and emails"). Change only the bracketed part, plus a word around it if the sentence needs it.
+- In the page builder, edit only **native** elements that Arch made for the practice to change: testimonial text and names, images, and the video element. Arch marks these with "Clinic edit" in the element's name. If nothing is marked, you may fill native testimonial cards that still show placeholder text (such as "[Parent name]"), and the page's native video element. You may also replace fill-in spots in square brackets inside native text elements, with wording the owner approved (see "Fill-in spots on pages and emails"). Change only the bracketed part, plus a word around it if the sentence needs it. You may also refresh a page's schema markup in its SEO settings after a text change (see "Refresh the page's search data").
 - Save, then send the owner the preview link and a screenshot, and say what changed. Publish only when the owner has reviewed it and asks you to publish.
 - Click through the platform to check something, for example that a page loads or an image shows.
 - Follow along with a team member so you can tell them exactly what to click.
